@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NuevoHorizonterp.com</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #1a1f2b, #05070c);
+      color: #fff;
+    }
+
+    .card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+
+    /* NAVBAR */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 40px;
+      background: rgba(0,0,0,0.55);
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-weight: 800;
+      font-size: 26px;
+    }
+
+    nav a {
+      margin-left: 24px;
+      text-decoration: none;
+      color: #cfd3ff;
+      font-weight: 500;
+    }
+
+    .login {
+      background: #111827;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+
+    /* CATEGORIES */
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      padding: 30px 40px;
+    }
+
+    .category {
+      background: linear-gradient(145deg, #0d1322, #060914);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 600;
+      box-shadow: 0 10px 40px rgba(0,0,0,.5);
+    }
+
+    /* GRID */
+    .grid {
+      padding: 10px 40px 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: linear-gradient(160deg, #0b1020, #05070c);
+      border-radius: 22px;
+      padding: 28px;
+      text-align: center;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.04), 0 20px 60px rgba(0,0,0,0.6);
+      transition: transform .25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .title {
+      font-size: 46px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .gradient-coins { background: linear-gradient(90deg, #ff5ef7, #ffc371); -webkit-background-clip: text; color: transparent; }
+    .gradient-ped { background: linear-gradient(90deg, #ff512f, #dd2476); -webkit-background-clip: text; color: transparent; }
+    .gradient-vip { background: linear-gradient(90deg, #999, #ff5ea8); -webkit-background-clip: text; color: transparent; }
+    .gradient-green { background: linear-gradient(90deg, #00ff99, #00c3ff); -webkit-background-clip: text; color: transparent; }
+    .gradient-purple { background: linear-gradient(90deg, #c471f5, #fa71cd); -webkit-background-clip: text; color: transparent; }
+    .gradient-yellow { background: linear-gradient(90deg, #fddb92, #d1fdff); -webkit-background-clip: text; color: transparent; }
+
+    .subtitle {
+      color: #9aa0ff;
+      font-size: 16px;
+      margin-bottom: 14px;
+    }
+
+    .price {
+      font-weight: 600;
+      color: #ffd369;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    @media(max-width: 900px){
+      .categories { grid-template-columns: repeat(2, 1fr); }
+      header { flex-direction: column; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>NuevoHorizonterp.com</h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="https://docs.google.com/document/d/1yDU4H_A57AwNMwMjH3IIBIuOP2FNOTuVDmLOGtop0oo/edit?usp=sharing">Normativas</a>
+    <a href="https://discord.gg/VHPmJZGBqd">Discord</a>
+    <a class="login" href="https://store.steampowered.com">Iniciar Sesión</a>
+  </nav>
+</header>
+
+<section class="categories">
+  <div class="category">⭐ Membresías VIP</div>
+  <div class="category">🚗 Vehículos</div>
+  <div class="category">🏢 Organización</div>
+  <div class="category">🧍 Facciones</div>
+</section>
+
+<a href="pagos.html" class="card-link">
+  <div class="card">
+    <div class="title gradient-ped">VIP</div>
+    <div class="subtitle">Membresías VIP</div>
+    <div class="price">Coming soon....</div>
+  </div>
+</a>
+
+<a href="pagos.html" class="card-link">
+  <div class="card">
+    <div class="title gradient-ped">Vehículo</div>
+    <div class="subtitle">Vehículo Único</div>
+    <div class="price">$4.999 / USD 3</div>
+  </div>
+</a>
+
+<a href="pagos.html" class="card-link">
+  <div class="card">
+    <div class="title gradient-ped">Vehículo</div>
+    <div class="subtitle">Vehículo Blindado</div>
+    <div class="price">$9.999 / USD 6.99</div>
+  </div>
+</a>
+
+<a href="pagos.html" class="card-link">
+  <div class="card">
+    <div class="title gradient-ped">Organización</div>
+    <div class="subtitle">Mafia</div>
+    <div class="price">$5.499 / USD 3.99 Mensual</div>
+  </div>
+</a>
+
+<a href="pagos.html" class="card-link">
+  <div class="card">
+    <div class="title gradient-ped">Organización</div>
+    <div class="subtitle">Organización Criminal</div>
+    <div class="price">$7.499 / USD 4.99 Mensual</div>
+  </div>
+</a>
+
+<a href="pagos.html" class="card-link">
+  <div class="card">
+    <div class="title gradient-ped">Propiedad</div>
+    <div class="subtitle">Casa Privada</div>
+    <div class="price">$7.499 / USD 4.99 Mensual</div>
+  </div>
+</a>
+
+
+
+
+</section>
+
+
+<footer>
+  © 2025 · Tienda De Nuevo Horizonte RP · By Nicooo
+</footer>
+
+</body>
+</html>
